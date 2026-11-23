@@ -19,7 +19,7 @@ const ADMIN_PASS = process.env.ADMIN_PASS || '31012002';
 const SECRET_KEY = process.env.JWT_SECRET || 'igambli_jwt_secret_31012002_prish07';
 const SESSION_EXPIRY_MS = 24 * 60 * 60 * 1000; // 24 hours
 
-let inMemoryNumber = '7366064847';
+let inMemoryNumber = '9288684725';
 
 app.use(cors());
 app.use(express.json());
@@ -115,7 +115,7 @@ app.get('/api/number', (req, res) => {
   const data = readData();
   res.json({
     success: true,
-    whatsappNumber: data.whatsappNumber || inMemoryNumber || '7366064847',
+    whatsappNumber: data.whatsappNumber || inMemoryNumber || '9288684725',
   });
 });
 
