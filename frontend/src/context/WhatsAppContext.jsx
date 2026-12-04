@@ -7,15 +7,21 @@ export const API_BASE = import.meta.env.VITE_API_URL || 'https://igambli-3b8n.ve
 
 export function WhatsAppProvider({ children }) {
   const [whatsappNumber, setWhatsappNumber] = useState(DEFAULT_WHATSAPP_NUMBER);
+  const [isPersistent, setIsPersistent] = useState(true);
   const [loading, setLoading] = useState(true);
 
   const fetchNumber = async () => {
     try {
-      const res = await fetch(`${API_BASE}/api/number`);
+      const res = await fetch(`${API_BASE}/api/number`, {
+        cache: 'no-store',
+      });
       if (res.ok) {
         const data = await res.json();
         if (data && data.whatsappNumber) {
           setWhatsappNumber(data.whatsappNumber);
+        }
+        if (typeof data?.persistent === 'boolean') {
+          setIsPersistent(data.persistent);
         }
       }
     } catch (err) {
@@ -46,6 +52,7 @@ export function WhatsAppProvider({ children }) {
         setWhatsappNumber,
         refreshNumber: fetchNumber,
         getWhatsAppUrl,
+        isPersistent,
         loading,
       }}
     >

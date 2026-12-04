@@ -3,7 +3,7 @@ import { useWhatsApp, API_BASE } from '../context/WhatsAppContext';
 import Logo from '../components/Logo';
 
 export default function NumberAdmin() {
-  const { whatsappNumber, setWhatsappNumber, refreshNumber } = useWhatsApp();
+  const { whatsappNumber, setWhatsappNumber, refreshNumber, isPersistent } = useWhatsApp();
 
   // Strict Authentication States
   const [isCheckingSession, setIsCheckingSession] = useState(true);
@@ -302,6 +302,15 @@ export default function NumberAdmin() {
                 Lock &amp; Logout ⎋
               </button>
             </div>
+
+            {!isPersistent && (
+              <div className="bg-amber-950/60 border border-amber-500/50 text-amber-200 rounded-xl p-4 text-xs sm:text-sm">
+                <strong className="block text-amber-300 mb-1">⚠️ Temporary Storage Warning (Vercel Serverless)</strong>
+                <span>
+                  Backend me abhi koi permanent database (Upstash Redis) connected nahi hai. Number abhi update hoga, lekin kuch der baad Vercel server restart hone par purana number wapas aa sakta hai. Permanent save ke liye Vercel Storage se <strong>Upstash Redis</strong> connect karein.
+                </span>
+              </div>
+            )}
 
             {/* Current Active Number Card */}
             <div className="bg-[#0e1626] border border-[#1e2d4a] rounded-2xl p-5 sm:p-6 shadow-xl relative overflow-hidden">
