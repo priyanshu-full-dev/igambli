@@ -33,6 +33,12 @@ const B2C_SITES = [
     url: 'https://rolexcasino.biz/',
     logo: '/games/1789197559728-Untitled design - 2026-09-12T123601.443 (1).png' 
   },
+  { 
+    id: 6, 
+    domain: 'd247.global', 
+    url: 'https://d247.global/',
+    logo: '/games/d247-logo.png' 
+  },
 ];
 
 export default function B2CSites() {
@@ -52,7 +58,7 @@ export default function B2CSites() {
         {/* Section Header */}
         <div className="mb-7">
           <h2 className="font-heading text-[24px] font-extrabold text-white tracking-wide inline-block">
-            Available All B2C Sites
+            Available All B2B &amp; B2C Sites
           </h2>
           <div className="w-[170px] h-[3px] bg-gradient-to-r from-[#e50914] to-[#ff5e3a] mt-1.5 rounded-full shadow-[0_0_12px_rgba(255,42,75,0.6)]" />
         </div>
