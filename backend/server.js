@@ -20,7 +20,7 @@ const ADMIN_PASS = process.env.ADMIN_PASS || '31012002';
 const SECRET_KEY = process.env.JWT_SECRET || 'igambli_jwt_secret_31012002_prish07';
 const SESSION_EXPIRY_MS = 24 * 60 * 60 * 1000; // 24 hours
 
-const DEFAULT_NUMBER = '9288684725';
+const DEFAULT_NUMBER = '7366064847';
 let inMemoryNumber = DEFAULT_NUMBER;
 
 app.use(cors());

@@ -389,12 +389,12 @@ export default function NumberAdmin() {
                       required
                       value={newNumber}
                       onChange={(e) => setNewNumber(e.target.value)}
-                      placeholder="e.g. 9288684725"
+                      placeholder="e.g. 7366064847"
                       className="w-full bg-[#141e33] border border-[#223354] rounded-lg pl-18 pr-3.5 py-3 text-sm font-mono text-white placeholder-gray-500 focus:outline-none focus:border-[#25D366] focus:ring-1 focus:ring-[#25D366] transition-all"
                     />
                   </div>
                   <span className="block text-[11px] text-gray-500 mt-1.5">
-                    Enter 10-digit number (e.g. 9288684725)
+                    Enter 10-digit number (e.g. 7366064847)
                   </span>
                 </div>
 
